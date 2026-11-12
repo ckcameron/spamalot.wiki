@@ -27,7 +27,18 @@ spamalot subscribe --all --category Catalog --dry-run
 
 When you want to request a publication, edit the generated `profile.json` with your own address and use `spamalot subscribe --source SLUG`. To stop mail from that source, use `spamalot unsubscribe --source SLUG` and follow the publisher's instructions. A receipt records the action you reported or the result the browser observed. Keep it for your records and confirm acceptance with the publisher if needed.
 
-## Documentation
+## Guides by topic
+
+- [Getting started](Getting-Started) covers setup, consent, and upgrades.
+- [Browser operations](Browser-Operations) covers requests, removal, and optional form adapters.
+- [Source health](Source-Health) explains how to check and repair publisher links.
+- [AI discovery](AI-Discovery) walks through provider setup and candidate review.
+- [Receipts and data](Receipts-and-Data) explains local files and request outcomes.
+- [Development](Development) covers tests, documentation generation, and wiki maintenance.
+- [Troubleshooting](Troubleshooting) covers common publisher and CLI issues.
+- [Safety and licensing](Safety-and-Licensing) covers the recipient and use restrictions.
+
+## Reference
 
 - [User guide](User-guide) covers installation, upgrades, and day-to-day use.
 - [Command reference](Command-reference) covers selection, receipts, source checks, and optional discovery.
@@ -37,4 +48,7 @@ When you want to request a publication, edit the generated `profile.json` with y
 - [Unix manual](Unix-manual) is the terminal reference, also available as `man spamalot`.
 - [Changelog](Changelog) lists releases and changes.
 - [License](License) contains the noncommercial share-alike terms and disclaimers.
+- [Command examples](Commands), [source and format notes](Sources-and-Formats), and [module map](Architecture) are quick references.
 - [Repository README](https://github.com/ckcameron/spamalot#readme) includes installation, upgrades, and examples.
+
+[Edit the wiki sources in the repository](https://github.com/ckcameron/spamalot/tree/main/wiki).
