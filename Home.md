@@ -29,6 +29,7 @@ When you want to request a publication, edit the generated `profile.json` with y
 
 ## Documentation
 
+- [User guide](User-guide) covers installation, upgrades, and day-to-day use.
 - [Command reference](Command-reference) covers selection, receipts, source checks, and optional discovery.
 - [Source format](Source-format) covers CSV, JSON, and site-specific browser adapters.
 - [Postal source directory](Postal-source-directory) lists the 45 bundled sources and their published opt-out routes.
