@@ -21,6 +21,8 @@ The bundled registry lists **45 sources** with signup and removal instructions.
 [Project wiki](https://github.com/ckcameron/spamalot/wiki) ·
 [Command reference](Command-reference) · [Source directory](Postal-source-directory)
 
+[Wiki maintenance](Development) explains how to update these pages.
+
 <p align="center"><img src="https://raw.githubusercontent.com/ckcameron/spamalot/main/assets/legal-warning.gif" width="860" alt="FLASHING RED LEGAL WARNING: U.S. addresses only. You must be the actual named recipient, check local law and publisher terms, accept responsibility, and understand there is no warranty and author liability is disclaimed to the extent allowed by law." /></p>
 
 **WARNING — read before running:** This project is untested for real-world legal
